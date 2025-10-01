@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Iron Man",
+    "image": "/img/ironman.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Capitán América",
+    "image": "/img/capitan.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Thor",
+    "image": "/img/thor.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Hulk",
+    "image": "/img/hulk.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Viuda Negra",
+    "image": "/img/viuda.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Ojo de Halcón",
+    "image": "/img/ojo-de-halcon.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Spider-Man",
+    "image": "/img/spiderman.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Doctor Strange",
+    "image": "/img/doctor.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Pantera Negra",
+    "image": "/img/pantera.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Capitana Marvel",
+    "image": "/img/capitana.jpg"
+  }
+]
